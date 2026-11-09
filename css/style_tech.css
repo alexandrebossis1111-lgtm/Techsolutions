@@ -1,0 +1,107 @@
+h1, h2 {
+    font-family: Georgia, serif;
+    color: #123c63;
+}
+
+.slogan {
+    color: #e67e22;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+body {
+    color: #333333;
+    background-color: #f4f6f86f;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    max-width: 1200px;
+    margin: auto;
+}
+
+p, li {
+    color: #333333;
+    font-weight: bold;
+}
+
+
+table {
+    border: 1px solid #f4f6f86f;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td {
+    border: 1px solid #f4f6f86f;
+    background-color: rgba(255, 255, 255, 0.31);
+    padding: 10px;
+}
+
+.logo {
+    width: 200px;
+    background-color: #f4f6f86f;
+    height: auto;
+    top: 10px;
+    right: 10px;
+    text-align: right;
+}
+
+nav {
+    background-color: #123c63;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lien-menu {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+}
+
+.lien-menu:hover {
+    background-color: #e67e22;
+}
+
+
+th {
+    border: 1px solid #f4f6f86f;
+    background-color: #123c63;
+    color: white;
+    padding: 10px;
+}
+
+
+section {
+    display: none;
+}
+
+#accueil {
+    display: block;
+}
+
+section:target {
+    display: block;
+}
+
+main:has(section:target) #accueil {
+    display: none;
+}
+
+main:has(#accueil:target) #accueil {
+    display: block;
+}
+
+
+#pied {
+    text-align: center;
+    font-size: 14px;
+    border-top: 3px solid #e67e22;
+    margin-top: 40px;
+}
